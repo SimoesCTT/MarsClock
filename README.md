@@ -1,5 +1,11 @@
 # Mars Clock
 
+
+<!-- payhip-funnel -->
+> **▶ Get Mars Clock ready to use:** [Buy on Payhip — instant download](https://payhip.com/b/Zog1c?utm_source=github&utm_medium=readme&utm_campaign=MarsClock) · Support: amexsimoes@gmail.com
+> Prefer building from source? This repo has you covered — see the install/build docs below.
+<!-- /payhip-funnel -->
+
 A Martian timekeeper for Android. No ads, no trackers, no INTERNET permission.
 
 ## Features
